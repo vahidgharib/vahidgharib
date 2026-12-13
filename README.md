@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vahid Gharibloo</h1>
-<h3 align="center">Computer Engineering student @ TED University · Java · DSA · Software Architecture</h3>
+<h3 align="center">Computer Engineering student @ TED University · Java · Python · DSA · Software Architecture</h3>
 
 <p align="left">
   🔭 I'm currently working on <b>Autonomous Multi-Robot Systems (ROS 2) & Python Pipelines</b><br>
